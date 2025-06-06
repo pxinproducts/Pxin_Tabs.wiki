@@ -1,4 +1,4 @@
-Welcome to the Pxin_Tabs wiki!
+Welcome to the  wiki!
 
 Title:
  Protect Your iPad 8/9th Gen (10.2") Screen with a Premium Privacy Filter from Pxin
